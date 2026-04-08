@@ -22,7 +22,7 @@
   "dependencies": {
     "@bcc-code/bcc-core-api-node-sdk": "latest",
     "@bcc-events/shared": "workspace:*",
-    "drizzle-orm": "^0.36.0",
+    "drizzle-orm": "^0.45.2",
     "elysia": "^1.1.30",
     "postgres": "^3.4.5",
     "jsonwebtoken": "^9.0.2",
